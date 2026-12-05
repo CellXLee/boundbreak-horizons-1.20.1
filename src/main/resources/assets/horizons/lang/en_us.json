@@ -1,0 +1,20 @@
+{
+  "creativetab.horizons_tab": "BoundBreak Horizons",
+  "creativetab.horizons_medical_tab": "BoundBreak: Medical",
+  "creativetab.horizons_world_tab": "BoundBreak: World Lore",
+  "creativetab.horizons_artifacts_tab": "BoundBreak: Artifacts",
+  "creativetab.horizons_personal_tab": "BoundBreak: Personal Lore",
+  "creativetab.horizons_playing_cards_tab": "BoundBreak: Playing Cards",
+  "creativetab.horizons_playing_cards_obscured_tab": "BoundBreak: Playing Cards",
+  "creativetab.horizons_borrowed_tab": "BoundBreak: Borrowed",
+
+  "block.horizons.azure_jadestone": "Azure Jadestone",
+
+  "item.horizons.boundbreak_icon": "BoundBreak",
+  "item.horizons.down_icon": "Down",
+  "item.horizons.up_icon": "Up",
+  "item.horizons.perdu_icon": "Perdu",
+  "item.horizons.robot_icon": "Robot",
+
+  "item.horizons.easter_egg": "Easter Egg"
+}
