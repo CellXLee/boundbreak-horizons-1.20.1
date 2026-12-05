@@ -15,6 +15,8 @@ public class ModCreativeModeTabs {
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, Horizons.MOD_ID);
 
     // TESTaroOnies
+// TESTAROONNIIIESSS but double
+
 
     // ==== NOTES BEFORE USING ====
     // Please read the tab descriptions! As they'll help you stay organized.
