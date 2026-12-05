@@ -14,6 +14,8 @@ public class ModCreativeModeTabs {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS =
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, Horizons.MOD_ID);
 
+    // TEST
+
     // ==== NOTES BEFORE USING ====
     // Please read the tab descriptions! As they'll help you stay organized.
     // Please keep dissimilar categories spaced from each other!
