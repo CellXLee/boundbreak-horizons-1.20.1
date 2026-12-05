@@ -34,8 +34,6 @@ public class Horizons
         modEventBus.addListener(this::addCreative);
     }
 
-    //test
-
     private void commonSetup(final FMLCommonSetupEvent event) {
 
     }
